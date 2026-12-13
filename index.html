@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ArcSATPrep – Free SAT Prep</title>
+<meta name="description" content="Free SAT prep: test overview, study plans, strategies, formulas, and interactive practice questions.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="#home">Arc<span>SAT</span>Prep</a>
+    <button id="menuBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav id="menu">
+      <a href="#overview">Overview</a>
+      <a href="#reading">Reading &amp; Writing</a>
+      <a href="#math">Math</a>
+      <a href="#plan">Study Plan</a>
+      <a href="#practice">Practice</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="wrap">
+    <h1>Raise your SAT score — for free.</h1>
+    <p>Clear explanations, proven strategies, a personalized study plan, and interactive practice questions with instant feedback.</p>
+    <a class="btn" href="#practice">Start practicing</a>
+    <a class="btn ghost" href="#plan">Build my study plan</a>
+  </div>
+</section>
+
+<section id="overview" class="wrap">
+  <h2>About the Digital SAT</h2>
+  <p>The SAT is now taken on a computer through the College Board's Bluebook app. It is <strong>adaptive by module</strong>: how you do on the first module of each section determines the difficulty of the second.</p>
+  <div class="grid">
+    <div class="card"><h3>Total time</h3><p>~2 hours 14 minutes</p></div>
+    <div class="card"><h3>Score range</h3><p>400–1600 (200–800 per section)</p></div>
+    <div class="card"><h3>Questions</h3><p>98 (54 Reading &amp; Writing, 44 Math)</p></div>
+    <div class="card"><h3>Calculator</h3><p>Allowed on all Math; built-in Desmos</p></div>
+  </div>
+  <table>
+    <thead><tr><th>Section</th><th>Modules</th><th>Questions</th><th>Time</th></tr></thead>
+    <tbody>
+      <tr><td>Reading &amp; Writing</td><td>2</td><td>27 each</td><td>32 min each</td></tr>
+      <tr><td>Math</td><td>2</td><td>22 each</td><td>35 min each</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Details can change; always confirm on <a href="https://satsuite.collegeboard.org/sat" target="_blank" rel="noopener">collegeboard.org</a>.</p>
+</section>
+
+<section id="reading" class="wrap">
+  <h2>Reading &amp; Writing</h2>
+  <p>Short passages, one question each. Four content domains:</p>
+  <div class="grid">
+    <div class="card"><h3>Craft &amp; Structure</h3><p>Words in context, text structure and purpose, cross-text connections.</p></div>
+    <div class="card"><h3>Information &amp; Ideas</h3><p>Central ideas, details, inferences, and using evidence (quantitative and textual).</p></div>
+    <div class="card"><h3>Standard English Conventions</h3><p>Punctuation, subject-verb agreement, verb tense, pronouns, sentence boundaries.</p></div>
+    <div class="card"><h3>Expression of Ideas</h3><p>Rhetorical synthesis and transitions.</p></div>
+  </div>
+  <h3>Strategies</h3>
+  <ul>
+    <li>Read the question first, then the passage, to know what to look for.</li>
+    <li>Predict an answer before looking at the choices.</li>
+    <li>The correct answer is always supported by the text — never choose on outside knowledge.</li>
+    <li>For transitions, identify the relationship (contrast, cause, addition, example) between the two sentences.</li>
+    <li>Choose the most concise option that is grammatically correct and keeps the meaning.</li>
+  </ul>
+  <h3>Grammar quick reference</h3>
+  <table>
+    <thead><tr><th>Rule</th><th>Example</th></tr></thead>
+    <tbody>
+      <tr><td>Two independent clauses: period, semicolon, or comma + FANBOYS</td><td>She studied; she passed.</td></tr>
+      <tr><td>Colon follows a complete sentence</td><td>He brought three things: a pen, a pencil, and ID.</td></tr>
+      <tr><td>Subject-verb agreement ignores intervening phrases</td><td>The box of pencils <em>is</em> on the desk.</td></tr>
+      <tr><td>Its (possessive) vs. it's (it is)</td><td>The dog wagged its tail.</td></tr>
+      <tr><td>Don't separate subject and verb with a single comma</td><td>The students who study ✔ improve.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="math" class="wrap">
+  <h2>Math</h2>
+  <p>Multiple choice and student-produced responses. Four domains:</p>
+  <div class="grid">
+    <div class="card"><h3>Algebra (~35%)</h3><p>Linear equations, inequalities, systems.</p></div>
+    <div class="card"><h3>Advanced Math (~35%)</h3><p>Quadratics, polynomials, exponentials, functions.</p></div>
+    <div class="card"><h3>Problem-Solving &amp; Data (~15%)</h3><p>Ratios, percents, statistics, probability.</p></div>
+    <div class="card"><h3>Geometry &amp; Trig (~15%)</h3><p>Area, volume, circles, right triangles, trig basics.</p></div>
+  </div>
+  <h3>Key formulas</h3>
+  <table>
+    <tbody>
+      <tr><td>Slope</td><td>m = (y₂ − y₁)/(x₂ − x₁)</td></tr>
+      <tr><td>Slope-intercept form</td><td>y = mx + b</td></tr>
+      <tr><td>Quadratic formula</td><td>x = (−b ± √(b² − 4ac)) / 2a</td></tr>
+      <tr><td>Vertex form</td><td>y = a(x − h)² + k</td></tr>
+      <tr><td>Circle</td><td>(x − h)² + (y − k)² = r²</td></tr>
+      <tr><td>Circle area / circumference</td><td>πr² / 2πr</td></tr>
+      <tr><td>Pythagorean theorem</td><td>a² + b² = c²</td></tr>
+      <tr><td>Special right triangles</td><td>30-60-90: x, x√3, 2x · 45-45-90: x, x, x√2</td></tr>
+      <tr><td>Exponential growth</td><td>y = a(1 + r)ᵗ</td></tr>
+      <tr><td>Mean</td><td>sum of values ÷ number of values</td></tr>
+    </tbody>
+  </table>
+  <h3>Strategies</h3>
+  <ul>
+    <li>Use Desmos: graph equations and find intersections instead of solving by hand.</li>
+    <li>Plug in answer choices or pick numbers for abstract problems.</li>
+    <li>Underline what the question asks (e.g., "2x" rather than "x").</li>
+    <li>Skip and flag hard questions; return after finishing the module.</li>
+  </ul>
+</section>
+
+<section id="plan" class="wrap">
+  <h2>Personalized Study Plan</h2>
+  <form id="planForm" class="form">
+    <label>Current score (400–1600)
+      <input type="number" id="curScore" min="400" max="1600" step="10" value="1000" required></label>
+    <label>Target score (400–1600)
+      <input type="number" id="tgtScore" min="400" max="1600" step="10" value="1200" required></label>
+    <label>Weeks until test
+      <input type="number" id="weeks" min="1" max="52" value="8" required></label>
+    <label>Hours per week
+      <input type="number" id="hours" min="1" max="40" value="6" required></label>
+    <button class="btn" type="submit">Generate plan</button>
+  </form>
+  <div id="planOut" aria-live="polite"></div>
+</section>
+
+<section id="practice" class="wrap">
+  <h2>Practice Questions</h2>
+  <div class="form inline">
+    <label>Subject
+      <select id="subject"><option value="all">All</option><option value="rw">Reading &amp; Writing</option><option value="math">Math</option></select></label>
+    <button class="btn" id="startQuiz">Start quiz</button>
+    <span id="best"></span>
+  </div>
+  <div id="quiz" aria-live="polite"></div>
+</section>
+
+<section id="faq" class="wrap">
+  <h2>FAQ</h2>
+  <details><summary>How often is the SAT offered?</summary><p>Several times a year in the US (March, May, June, August, October, November, December). Check College Board for current dates.</p></details>
+  <details><summary>Is there a guessing penalty?</summary><p>No. Always answer every question.</p></details>
+  <details><summary>How long should I prepare?</summary><p>Most students benefit from 8–12 weeks at 5–8 hours per week.</p></details>
+  <details><summary>Should I retake the test?</summary><p>Many students improve on a second attempt. Most colleges accept your best section scores ("superscoring") — check each school's policy.</p></details>
+  <details><summary>Where can I get official practice?</summary><p>Bluebook (College Board's app) has full-length adaptive practice tests, and Khan Academy offers free official SAT practice.</p></details>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© <span id="year"></span> ArcSATPrep. Independent study resource, not affiliated with College Board. SAT® is a registered trademark of College Board.</p>
+  </div>
+</footer>
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
